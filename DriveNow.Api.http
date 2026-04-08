@@ -1,0 +1,6 @@
+@DriveNow.Api_HostAddress = http://localhost:5090
+
+GET {{DriveNow.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
